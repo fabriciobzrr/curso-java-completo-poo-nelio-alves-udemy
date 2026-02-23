@@ -11,14 +11,16 @@ public class App {
         LocalDate today = LocalDate.now();
 
         Order order = new Order(2331, today, OrderStatus.PENDING_PAYMENT);
+
         OrderStatus os1 = OrderStatus.PROCESSING;
         OrderStatus os2 = OrderStatus.valueOf("SHIPPED");
         OrderStatus os3 = OrderStatus.valueOf("DELIVERED");
+
+        System.out.println(order);
 
         System.out.println(os1.toString());
         System.out.println(os2.toString());
         System.out.println(os3.toString());
 
-        System.out.println(order);
     }
 }
