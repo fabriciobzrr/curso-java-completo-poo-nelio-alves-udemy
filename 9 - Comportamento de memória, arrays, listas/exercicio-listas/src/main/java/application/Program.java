@@ -40,7 +40,7 @@ public class Program {
         }
 
         System.out.println();
-        System.out.print("Selecione o Id do empregado a aumentar o salário: ");
+        System.out.print("Selecione o ID do empregado a aumentar o salário: ");
         int idFind = sc.nextInt();
         Employee emp = list.stream().filter(x -> x.getId() == idFind).findFirst().orElse(null);
 //        Integer position = findId(list, idFind);
